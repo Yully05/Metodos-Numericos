@@ -124,7 +124,7 @@ python -m unittest discover tests
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/tu-usuario/nombre-del-repositorio.git
+   git clone https://github.com/Yully05/Herramienta-Computacional-de-Metodos-Numericos.git
    ```
 2. **Ingresar a la carpeta del proyecto:**
    ```bash
