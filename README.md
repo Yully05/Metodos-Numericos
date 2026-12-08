@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Estado](https://img.shields.io/badge/estado-Terminado-yellow?style=for-the-badge)
+![Estado](https://img.shields.io/badge/estado-Terminado-brightgreen?style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/plataforma-Escritorio-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 
 </div>
@@ -124,7 +124,7 @@ python -m unittest discover tests
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com/Yully05/Herramienta-Computacional-de-Metodos-Numericos.git
+   git clone https://github.com/Yully05/Metodos-Numericos.git
    ```
 2. **Ingresar a la carpeta del proyecto:**
    ```bash
@@ -132,7 +132,7 @@ python -m unittest discover tests
    ```
 3. **Ejecutar el programa principal:**
    ```bash
-   python Proyecto_Simulacion.py
+   python Metodos_Numericos.py
    ```
 
 ---
