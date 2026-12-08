@@ -7,7 +7,7 @@ Métodos Numéricos - Interfaz sencilla con Tkinter (solo librería estándar)
 5. Diferencias divididas de Newton
 6. Futuro (próximamente)
 
-Ejecutar:  python Proyecto_Simulacion.py
+Ejecutar:  python Metodos_Numericos.py
 """
 from interfaz import App
 
